@@ -37,7 +37,7 @@ Results are shown immediately in the browser. There is no form and no data is co
 
 MelCole AI Ed teaches non-coders — including corporate teams — to build their own AI teams. The proof behind this checker comes from Mel's own corporate role, where she did the work of five people solo for years before building an AI team around the work:
 
-- Checking 32 requests took **5,200 minutes by hand**. An AI-assisted script does it in **2 seconds** — human in the loop.
+- Checking 32 requests took **160 minutes by hand — five minutes each**. An AI-assisted script does it in **2 seconds** — human in the loop.
 - Setting up a kickoff call took about **30 minutes**. It's now automated to **a fraction of a second**.
 
 Those results came from readiness — clear workflows, organized systems, and a person directing the team — not from buying a tool. This checker shows an organization where it stands on exactly that.
